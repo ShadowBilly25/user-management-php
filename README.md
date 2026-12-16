@@ -14,7 +14,7 @@ API REST de gestion des utilisateurs construite avec Laravel 13, PHP, SQLite et 
 
 ## Prérequis
 
-- PHP 8.3 ou supérieur
+- PHP 8.4 ou supérieur
 - Composer
 - L'extension PHP SQLite activée
 - Node.js et npm (uniquement pour les ressources frontend)
@@ -27,12 +27,7 @@ Depuis le dossier du projet :
 composer install
 ```
 
-Si la dépendance JWT n'est pas déjà présente dans votre installation, ajoutez-la :
-
-```bash
-composer require php-open-source-saver/jwt-auth
-php artisan vendor:publish --provider="PHPOpenSourceSaver\JWTAuth\Providers\LaravelServiceProvider"
-```
+Le package d'authentification JWT est installé avec `composer install`.
 
 Créez un fichier `.env` à la racine du projet, puis configurez au minimum les paramètres suivants :
 
